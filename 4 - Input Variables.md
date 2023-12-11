@@ -15,22 +15,31 @@ While there are many types of arrival patterns, our project will focus on two as
 
 An example of arrival probabilities from each floor to every other floor is as shown below:
 
-|   | 1              | 2              | 3              | 4              | 5              | 6              |
-|---|----------------|----------------|----------------|----------------|----------------|----------------|
-| 1 | 0              | $\frac{1}{30}$ | $\frac{1}{30}$ | $\frac{1}{30}$ | $\frac{1}{30}$ | $\frac{1}{30}$ |
-| 2 | $\frac{1}{30}$ | 0              | $\frac{1}{30}$ | $\frac{1}{30}$ | $\frac{1}{30}$ | $\frac{1}{30}$ |
-| 3 | $\frac{1}{30}$ | $\frac{1}{30}$ | 0              | $\frac{1}{30}$ | $\frac{1}{30}$ | $\frac{1}{30}$ |
-| 4 | $\frac{1}{30}$ | $\frac{1}{30}$ | $\frac{1}{30}$ | 0              | $\frac{1}{30}$ | $\frac{1}{30}$ |
-| 5 | $\frac{1}{30}$ | $\frac{1}{30}$ | $\frac{1}{30}$ | $\frac{1}{30}$ | 0              | $\frac{1}{30}$ |
-| 6 | $\frac{1}{30}$ | $\frac{1}{30}$ | $\frac{1}{30}$ | $\frac{1}{30}$ | $\frac{1}{30}$ | 0              |
-
+|       | 1              | 2              | 3              | 4              | 5              | 6              | Total         |
+|-------|----------------|----------------|----------------|----------------|----------------|----------------|---------------|
+| 1     | 0              | $\frac{1}{30}$ | $\frac{1}{30}$ | $\frac{1}{30}$ | $\frac{1}{30}$ | $\frac{1}{30}$ | $\frac{1}{6}$ |
+| 2     | $\frac{1}{30}$ | 0              | $\frac{1}{30}$ | $\frac{1}{30}$ | $\frac{1}{30}$ | $\frac{1}{30}$ | $\frac{1}{6}$ |
+| 3     | $\frac{1}{30}$ | $\frac{1}{30}$ | 0              | $\frac{1}{30}$ | $\frac{1}{30}$ | $\frac{1}{30}$ | $\frac{1}{6}$ |
+| 4     | $\frac{1}{30}$ | $\frac{1}{30}$ | $\frac{1}{30}$ | 0              | $\frac{1}{30}$ | $\frac{1}{30}$ | $\frac{1}{6}$ |
+| 5     | $\frac{1}{30}$ | $\frac{1}{30}$ | $\frac{1}{30}$ | $\frac{1}{30}$ | 0              | $\frac{1}{30}$ | $\frac{1}{6}$ |
+| 6     | $\frac{1}{30}$ | $\frac{1}{30}$ | $\frac{1}{30}$ | $\frac{1}{30}$ | $\frac{1}{30}$ | 0              | $\frac{1}{6}$ |
+| Total | $\frac{1}{6}$  | $\frac{1}{6}$  | $\frac{1}{6}$  | $\frac{1}{6}$  | $\frac{1}{6}$  | $\frac{1}{6}$  |               |
 ### Ground Floor Heavy Pattern
 - A fixed proportion of people arriving and leaving every floor
 - An equal proportion of people go from ground floor to every other floor
 - Same proportion of people going from ground to other floors is same as proportion going from other floors to ground
 - Remaining proportion of people going between the remaining floors are split equally
 
-SAMPLE INCLUDED HERE
+In this example, we fix the fixed proportion of people arriving and leaving level 1 as $0.35$
+|       | 1      | 2       | 3       | 4       | 5       | 6       | Total  |
+|-------|--------|---------|---------|---------|---------|---------|--------|
+| 1     | 0      | $0.07$  | $0.07$  | $0.07$  | $0.07$  | $0.07$  | $0.35$ |
+| 2     | $0.07$ | 0       | $0.015$ | $0.015$ | $0.015$ | $0.015$ | $0.13$ |
+| 3     | $0.07$ | $0.015$ | 0       | $0.015$ | $0.015$ | $0.015$ | $0.13$ |
+| 4     | $0.07$ | $0.015$ | $0.015$ | 0       | $0.015$ | $0.015$ | $0.13$ |
+| 5     | $0.07$ | $0.015$ | $0.015$ | $0.015$ | 0       | $0.015$ | $0.13$ |
+| 6     | $0.07$ | $0.015$ | $0.015$ | $0.015$ | $0.015$ | 0       | $0.13$ |
+| Total | $0.35$ | $0.13$  | $0.13$  | $0.13$  | $0.13$  | $0.13$  |        |
 
 # Group Control Strategy
 For Group Control Strategy, we chose to adopt and test 3 strategies.
