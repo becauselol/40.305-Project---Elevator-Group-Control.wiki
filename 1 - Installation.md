@@ -27,7 +27,9 @@ from the main project folder
 
 In the `main.py` file, we can modify the parameters to set the various inputs and policies for the simulation
 
-This section the params sets the overall parameters of the simulation
+For more details about how to modify and what each condition is set based on, please refer to other sections of the Wiki.
+
+The params sets the overall parameters of the simulation
 ```python
 params = {
         "seed": 1,
@@ -36,7 +38,7 @@ params = {
         "simulation_duration": 72000
         }
 ```
-
+For other Inputs:
 ```python
 """
 Controller Policies can be set to
