@@ -89,7 +89,7 @@ We see that for the Ground Floor Heavy Arrival pattern, the idle time for elevat
 Overall, we still see that the Nearest Elevator policy is the best at minimizing the idle time of the elevators.
 
 ## Data for above Analysis
-## Table: Average Wait Times for Passengers (Uniform Arrival Pattern, idle floors `(3,3,4)`)
+Table: Average Wait Times for Passengers (Uniform Arrival Pattern, idle floors `(3,3,4)`)
 |    | controller | steady state average | floor | lower interval | upper interval |
 |---:|-----------:|---------------------:|------:|---------------:|---------------:|
 |  0 |     Random |             4.514733 |     1 |       4.436524 |       4.592942 |
@@ -111,7 +111,7 @@ Overall, we still see that the Nearest Elevator policy is the best at minimizing
 | 16 |    Nearest |             3.494518 |     5 |       3.420404 |       3.568632 |
 | 17 |    Nearest |             4.448232 |     6 |       4.367788 |       4.528677 |
 
-## Table: Average Wait Times for Passengers (Ground Floor Heavy Arrival Pattern, idle floors `(3,3,3)`)
+Table: Average Wait Times for Passengers (Ground Floor Heavy Arrival Pattern, idle floors `(3,3,3)`)
 |    | controller | steady state average | floor | lower interval | upper interval |
 |---:|-----------:|---------------------:|------:|---------------:|---------------:|
 |  0 |     Random |             3.923278 |     1 |       3.855924 |       3.990633 |
@@ -131,7 +131,7 @@ Overall, we still see that the Nearest Elevator policy is the best at minimizing
 | 14 |    Nearest |             2.322586 |     3 |       2.253161 |       2.392011 |
 | 15 |    Nearest |             3.085365 |     4 |       3.014425 |       3.156305 |
 
-## Table: Proportion of Idle Time per elevator (Uniform Arrival Pattern, idle floors `(3,3,4)`)
+Table: Proportion of Idle Time per elevator (Uniform Arrival Pattern, idle floors `(3,3,4)`)
 |   | controller | steady state average | elevator | lower interval | upper interval |
 |--:|-----------:|---------------------:|---------:|---------------:|---------------:|
 | 0 |     Random |             0.206831 |        1 |       0.197204 |       0.216459 |
@@ -144,7 +144,7 @@ Overall, we still see that the Nearest Elevator policy is the best at minimizing
 | 7 |    Nearest |             0.116788 |        2 |       0.111514 |       0.122062 |
 | 8 |    Nearest |             0.119295 |        3 |       0.113849 |       0.124740 |
 
-## Table: Proportion of Idle Time per elevator (Ground Floor Heavy Arrival Pattern, idle floors `(3,3,3)`)
+Table: Proportion of Idle Time per elevator (Ground Floor Heavy Arrival Pattern, idle floors `(3,3,3)`)
 |   | controller | steady state average | elevator | lower interval | upper interval |
 |--:|-----------:|---------------------:|---------:|---------------:|---------------:|
 | 0 |     Random |             0.228695 |        1 |       0.219485 |       0.237905 |

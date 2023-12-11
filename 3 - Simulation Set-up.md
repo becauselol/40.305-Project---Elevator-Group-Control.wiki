@@ -41,12 +41,22 @@ The Event Graph is as shown below:
 
 [[/images/elevator_event_graph.png|event graph]]
 
+A brief description and outline of the simulation's event graph is as below:
+
 ### Passenger Arrivals
 The main event driving the whole simulation is the passenger arrivals. Only when passengers arrive, then we trigger elevators to move.
 
 We do so by finding out which elevator is assigned to respond to the new passenger arrival and we trigger the elevator movement respectively.
 
-### Elevator movements
+### Elevator Movements
+The elevator will then keep track of which floors it needs to stop at.
+Thus, when it moves from one floor to the next, it will check whether anyone wants to get on/get off on that floor.
+It will then open its doors as required and let people alight/board
+Following which, when it closes its doors, it then determines which direction it needs to move in next.
+
+If it no longer has any calls to respond to, it will simply move into its "idle sequence" where it will check if it is on its idle floor, if not, it will wait for a bit before it starts its movement to its designated idle floor.
+When the elevator starts moving to its idle floor, it cannot be disturbed and will not respond to any calls.
+Thus, when it reaches its idle floor, it will check again to see if it still needs to respond to any other calls.
 
 ## Elevator Movement Logic
 Each elevator is programmed to follow the same operation logic.
