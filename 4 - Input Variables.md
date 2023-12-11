@@ -69,9 +69,9 @@ def assign_call(self, floor_call, direction, time):
 ```
 
 ## Nearest Elevator Assignment
-For the Nearest Elevator heuristic, we calculate the assumed worst case distance that the elevator will travel. Hence, whichever elevator is the closest in terms of this heuristic will be assigned to respond to the external call.
+For the Nearest Elevator Assignment method, we calculate the assumed worst case distance that the elevator will travel as a heuristic. Hence, whichever elevator is the closest in terms of this heuristic will be assigned to respond to the external call.
 
-This meant that we had a 
+This meant that the `assign_call` function simply calculates the heuristic value for each elevator and based on the minimum values, find the elevators that fulfil this condition and select an elevator that has the lowest heuristic value.
 ```python
 def assign_call(self, floor_call, direction, time):
     heuristic_values = [(self.heuristic(elevator_id, floor_call, direction), elevator_id) for elevator_id in range(1, self.num_elevators + 1)]
@@ -80,6 +80,21 @@ def assign_call(self, floor_call, direction, time):
     min_choices = [e_id for h, e_id in heuristic_values if h == min_val]
     return random.choice(min_choices)
 ```
+
+The heuristic is calculated as based on the following cases:
+1. The Elevator is moving towards the `floor_call` in the same `direction`
+    - `heuristic = abs(elevator.floor - floor_call)`
+2. The Elevator is moving away from the `floor_call` in the same `direction`
+    - `heuristic = 2 * self.num_floors - abs(elevator.floor - floor_call)`
+    - This is because based on the SCAN algorithm, the elevator will at most move to the highest/lowest floor, then back to the lowest/highest floor and then finally to the `floor_call`
+3. The Elevator is moving away from the `floor_call` in the opposite `direction`
+    - `heuristic = 2 * elevator.floor + abs(elevator.floor - floor_call)`
+    - This is because based on the SCAN algorithm, the elevator will at most move to the highest/lowest floor, then back to the `floor_call`
+4. The Elevator is moving towards the `floor_call` in the opposite `direction`
+    - `heuristic = 2 * floor_call + abs(elevator.floor - floor_call)`
+    - This is because based on the SCAN algorithm, the elevator will at most move to the highest/lowest floor, then back to the `floor_call`
+
+This heuristic calculation is as shown in the method `heuristic`
 ```python
     def heuristic(self, elevator_id, floor_call, direction):
         elevator = self.liftControllers[elevator_id].elevator
