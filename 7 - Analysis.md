@@ -15,13 +15,25 @@ For the Ground Floor Heavy Arrival Pattern
 
 We see that among all the controllers, the Nearest Elevator policy works the best and is able to minimize both the idle time and wait times the best, regardless of the arrival pattern.
 
-The top combinations are shown in the tables below
+The top combinations and some of their statistics are shown in the tables below
 
 Uniform Arrival Pattern:
-
+|   | controller | idle floor config | num cycles | wait time |  idle time |
+|--:|-----------:|------------------:|-----------:|----------:|-----------:|
+| 1 |    Nearest |         (3, 3, 4) |        375 |  3.211126 |   0.117448 |
+| 2 |    Nearest |         (3, 4, 4) |        391 |  3.217938 |   0.119769 |
+| 3 |    Nearest |         (3, 3, 3) |        390 |  3.240747 |   0.116447 |
+| 4 |    Nearest |         (4, 4, 4) |        398 |  3.258347 |   0.119106 |
+| 5 |    Nearest |         (3, 4, 5) |        400 |  3.266873 |   0.120828 |
 
 Ground Floor Heavy Arrival Pattern:
-
+|   | controller | idle floor config | num cycles | wait time | idle time |
+|--:|-----------:|------------------:|-----------:|----------:|----------:|
+| 1 |    Nearest |         (3, 3, 3) |        310 |  3.211491 |  0.106031 |
+| 2 |    Nearest |         (3, 3, 4) |        322 |  3.238365 |  0.109021 |
+| 3 |    Nearest |         (2, 3, 3) |        316 |  3.251655 |  0.105699 |
+| 4 |    Nearest |         (2, 3, 4) |        312 |  3.256100 |  0.108547 |
+| 5 |    Nearest |         (3, 4, 4) |        294 |  3.257771 |  0.112682 |
 
 # Focusing on Idle Configurations
 We then focus on the various idle floor configurations for the Nearest Elevator policy and see which performs the best.
@@ -47,11 +59,11 @@ However, for the Ground Floor Heavy pattern, this might be because the distribut
 ## Wait Time by Floor
 We also decided to look closer and compare the results betwen group controllers for the same idle configuration.
 
-Uniform Arrival Pattern:
+Uniform Arrival Pattern, with the idle configuration `(3,3,4)`:
 <br/><br/>
 [[/images/wait_time_comparison_graph_uniform.png|wait time uniform comparing controllers]]
 
-Ground Floor Heavy Arrival Pattern:
+Ground Floor Heavy Arrival Pattern, with the idle configuration `(3,3,3)`:
 <br/><br/>
 [[/images/wait_time_comparison_graph_groundheavy.png|wait time groundheavy comparing controllers]]
 
