@@ -61,6 +61,15 @@ There are a few states the elevator can be in
 Given the objectives of the simulation, we detail how we calculate our objective statistics as follows.
 
 ## Average Wait Time per Passenger
+The average wait time per passenger is calculated as follows
+
+$$
+\frac{\mathbb{E}[W]}{\mathbb{E}[P]}
+$$
+
+Where 
+- $W$ is the random variable of the total wait time in a cycle
+- $P$ is the random variable of the total number of passengers in a cycle
 
 ## Percentage of Idle Time of Elevators
 
