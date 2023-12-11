@@ -29,6 +29,7 @@ Each event is a class that will run various operations. Details about each event
 ## Simulation Logic Flow
 The Event Graph is as shown below:
 
+[[/images/elevator_event_graph.png|event graph]]
 
 
 ## Elevator Movement Logic
