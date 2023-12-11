@@ -23,4 +23,9 @@ The Wiki is organized as follows
     - Discuss and show graphical and numerical output from running experiments
 8. Conclusion
 
+Project was done by
+- Yong Zhe Rui Gabriel 1005154 
+- Lim Azib Bin Adam 1005209
+- Ong Kai Xin Chloe 1005517
+
 
