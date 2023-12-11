@@ -32,13 +32,72 @@ For Group Control Strategy, we chose to adopt and test 3 strategies.
 3. Nearest Elevator Assignment
     - External calls are assigned based on a heuristic based on the floor the elevators are on
 
+Each Group Controller only has differences in their implementation of the method `assign_call`.
 Details on each assignment strategy and the respective code is shown below.
 
 ## Random Assignment
+For random assignment, the `assign_call` method is simply as follows
+
+```python
+def assign_call(self, floor_call, direction, time):
+    return random.randint(1, self.num_elevators)
+```
+
+This just means that a random elevator is assigned anytime a new external call is made.
 
 ## Zoning Assignment
+For zoning assignment, we first assigned each elevator to a set of floors.
+For the purpose of our simulation, the following is the zoning configuration
+```python
+zones = {
+        1: [1, 2],
+        2: [3, 4],
+        3: [5, 6]
+    }
+```
+This means that: 
+- Elevator 1 will only respond to calls from Floor 1 and 2
+- Elevator 2 will only respond to calls from Floor 3 and 4
+- Elevator 3 will only respond to calls from Floor 5 and 6
+
+Each floor is then mapped to the elevators in a dictionary `floor_to_elevator`. This way, if there are multiple elevators assigned to the same floor, the simulation can still handle it. However, if multiple elevators are assigned to the same floor, when a call is made, the call will randomly be assigned to the assigned elevators.
+
+Then the `assign_call` method is as follows:
+```python
+def assign_call(self, floor_call, direction, time):
+    return random.choice(self.floor_to_elevator[floor_call])
+```
 
 ## Nearest Elevator Assignment
+For the Nearest Elevator heuristic, we calculate the assumed worst case distance that the elevator will travel. Hence, whichever elevator is the closest in terms of this heuristic will be assigned to respond to the external call.
+
+This meant that we had a 
+```python
+def assign_call(self, floor_call, direction, time):
+    heuristic_values = [(self.heuristic(elevator_id, floor_call, direction), elevator_id) for elevator_id in range(1, self.num_elevators + 1)]
+
+    min_val, _ = min(heuristic_values)
+    min_choices = [e_id for h, e_id in heuristic_values if h == min_val]
+    return random.choice(min_choices)
+```
+```python
+    def heuristic(self, elevator_id, floor_call, direction):
+        elevator = self.liftControllers[elevator_id].elevator
+        heuristic = abs(elevator.floor - floor_call)
+
+        if direction == elevator.direction:
+            if elevator.floor * direction.value >= floor_call * direction.value:
+                heuristic = 2 * self.num_floors - heuristic
+
+        else:
+            if elevator.direction in [Move.UP, Move.DOWN]:
+                if elevator.floor * direction.value >= floor_call * direction.value:
+                    heuristic = 2 * floor_call + heuristic
+                else:
+                    heuristic = 2 * elevator.floor + heuristic
+
+        return heuristic
+```
 
 # Idle Floor Configuration
 
