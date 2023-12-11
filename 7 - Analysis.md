@@ -3,8 +3,8 @@ For each Controller type and Idle Configuration type, we ran a simulation of 720
 - Wait Time Per Passenger
 - Proportion of Idle Time per Elevator
 
-Calculations are defined as shown in [[Section 5|wiki/5 - Outputs.md]] under the calculations section
-All code used to generate these plots are found in [plotting analysis file](https://github.com/becauselol/40.305-Project---Elevator-Group-Control/blob/main/plotting_analysis.ipynb)
+Calculations are defined as shown in [[Section 5|5 - Outputs.md]] under the calculations section
+All code used to generate these plots are found in [analysis notebook](https://github.com/becauselol/40.305-Project---Elevator-Group-Control/blob/main/analysis_notebook.ipynb)
 
 We then plot these results on a scatter plot as shown below:
 
