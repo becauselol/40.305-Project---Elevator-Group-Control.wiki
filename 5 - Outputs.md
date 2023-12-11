@@ -11,6 +11,9 @@ The types of outputs available from the simulation are:
 
 ## Elevator Outputs
 
+# Definition of Regenerative Cycle
+
+
 # Calculations for Experiment Outputs
 
 ## Average Wait Time per Passenger
