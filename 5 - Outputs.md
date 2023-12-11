@@ -75,7 +75,7 @@ Where
 Following the regenerative method for analysing output, the percentage of idle time per elevator is calculated as follows
 
 $$
-\text{Steady State Average} = \frac{\mathbb{E}[T]}{\mathbb{E}[C]}
+\text{Steady State Average} = \frac{1}{\text{Number of Elevators}}\frac{\mathbb{E}[T]}{\mathbb{E}[C]}
 $$
 
 Where 
