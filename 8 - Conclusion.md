@@ -3,7 +3,7 @@ We see that having useful heuristics as the group control policy is an effective
 
 In general, Elevator Group Control is a complex problem that has no easy solution. While one set of settings may work for a specific arrival pattern, it may not hold for another.
 
-## Future Improvements
+# Future Improvements
 It will be good if we can reduce as many of our assumptions as possible and also implement elevator movement algorithms that more closely mimic real life.
 
 Conditions like

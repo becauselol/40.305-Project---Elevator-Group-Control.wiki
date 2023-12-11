@@ -1,13 +1,44 @@
-# Simulation Set-Up
-
+# Elevator Group Set-Up
+The simulation has parameters that are setup to be similar to the SUTD elevators in Building 1 and 2.
 
 ## Number of Elevators
+The group control system handles only 3 elevators.
 
 ## Number of Floors
+There will be 6 floors for the system to consider.
 
-## Type of Simulation
+## Calling of Elevators
+Floors can also be selected by passengers inside the elevator
+
+### External 
+Elevators can be called from passengers arriving outside the elevator.
+Passengers are able to indicate if they are moving up or down from this button.
+
+### Internal
+Once passengers board, they are able to indicate which floor they want to move towards
+
+# Type of Simulation
+For this simulation, we will be using the Discrete Event Simulation framework to simulate the system's operations.
+
+This was chosen to allow for finegrained time-stamps in the simulation
+
+The overall simulation is run by an event queue and events are processes one by one.
+
+Each event is a class that will run various operations. Details about each event is shown in the repository.
 
 ## Simulation Logic Flow
+The Event Graph is as shown below:
+
+
 
 ## Elevator Movement Logic
+Each elevator is programmed to follow the same operation logic.
+
+It follows the SCAN algorithm.
+
+This movement logic has been shown to be the most optimal for a single shaft elevator as it prevents starvation of service to less frequented floors.
+
+The logic flow is as described below:
+
+### Movement Logic Steps
 
