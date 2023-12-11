@@ -74,9 +74,11 @@ Where
 - $P$ is the random variable of the total number of passengers in a cycle
 
 $W_i$ for $W$ in cycle $i$ is calculated as follows:
+
 $$
 W_i = \sum_{j \in \text{all passengers in cycle i}} W_{ij}
 $$
+
 Where $W_{ij}$ is the wait time experienced by customer $j$ that is in cycle $i$.
 
 ## Percentage of Idle Time per Elevators
@@ -91,8 +93,10 @@ Where
 - $C$ is the random variable of the cycle duration
 
 $T_i$ for $T$ in cycle $i$ is calculated as follows:
+
 $$
 T_i = \sum_{j \in \text{Elevators}} T_{ij}
 $$
+
 Where $T_{ij}$ is the total amount of idle time experienced by elevator $j$ that in cycle $i$.
 
