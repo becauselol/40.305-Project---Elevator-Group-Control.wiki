@@ -135,9 +135,9 @@ This heuristic calculation is as shown in the method `heuristic`
 # Idle Floor Configuration
 The Idle Floor for each elevator can also be configured.
 
-This means that there is a variety of configurations that we can set the 3 lifts to.
+The Idle Floor determines the floor that an elevator returns to after it no longer has any calls to respond to.
 
-There are a total of 56 combinations to test.
+Given that this can be configured for each lift, this means that there is a variety of configurations that we can set the 3 lifts to. There are a total of 56 combinations to test.
 
 This is because there are duplicated configurations, which thus reduce the number of unique combinations to only 56. For example the settings `[1, 2, 3]` is the same as `[1, 3, 2]`. Hence, there are only 56 unique combinations. 
 

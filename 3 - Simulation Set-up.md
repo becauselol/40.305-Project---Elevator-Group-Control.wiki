@@ -17,6 +17,16 @@ Passengers are able to indicate if they are moving up or down from this button.
 ### Internal
 Once passengers board, they are able to indicate which floor they want to move towards
 
+## Other Assumptions and Settings
+- Once elevators start moving towards their idle floor, they are not able to be called
+- Elevators take 1 unit of time to move from one floor to another
+- Elevators will always open their doors for 0.5 units of time at each floor
+- After, the Elevator has fulfilled all its assigned calls, it will wait for 1 unit of time at the floor they reached before starting their movement to their configured idle floor
+- Elevators have infinite capacity
+- People boarding and alighting the elevator is an instantaneous action
+- After an elevator reaches a floor, passengers immediately alight
+- Passengers board the elevator just before the elevator closes its doors
+
 # Type of Simulation
 For this simulation, we will be using the Discrete Event Simulation framework to simulate the system's operations.
 
