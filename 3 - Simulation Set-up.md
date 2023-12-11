@@ -48,9 +48,22 @@ Each elevator is programmed to follow the same operation logic.
 It follows the SCAN algorithm.
 
 This movement logic has been shown to be the most optimal for a single shaft elevator as it prevents starvation of service to less frequented floors.
+This means that if the lift is going up, the elevator will keep servicing calls that are above it until it needs to start going down and vice versa.
 
 The logic flow is as described below:
 
 ### Movement Logic Steps
+Assume the Elevator is moving UP
+
+1. Check if there are 
+    - any calls going up that are above the lift's current floor
+    - any calls going down that are above the lift's current floor
+2. If there are any calls, then continue going UP
+3. If there are no more calls going above, check if there are
+    - any calls going down that are below the lift's current floor
+    - any calls going up that are below the lift's current floor
+4. If so, then change direction to go DOWN to respond to those floors
+5. If no other calls to respond to, set the Elevator to a WAIT state
+6. If the Elevator is on its idle floor, set the Elevator to an IDLE state
 
 
