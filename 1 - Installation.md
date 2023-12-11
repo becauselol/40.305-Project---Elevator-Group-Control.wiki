@@ -21,7 +21,15 @@ To run the simulation, simply run
 python main.py
 ```
 
-from the main project folder
+from the root project folder
+
+If you would like to produce the experiment results, run
+
+```shell
+python main_experiment_fil.py
+```
+
+However, do note that it will take 30 minutes to run all combinations
 
 ## Modifying the Simulation
 
