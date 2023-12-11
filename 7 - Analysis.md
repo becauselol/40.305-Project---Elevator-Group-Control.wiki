@@ -3,7 +3,7 @@ For each Controller type and Idle Configuration type, we ran a simulation of 720
 - Wait Time Per Passenger
 - Proportion of Idle Time per Elevator
 
-Calculations are defined as shown in [Section 5 Calculations](5 - Outputs.md#calculations-for-experiment-outputs)
+Calculations are defined as shown in [Section 5](5 - Outputs.md) under the calculations section
 
 We then plot these results on a scatter plot as shown below:
 
