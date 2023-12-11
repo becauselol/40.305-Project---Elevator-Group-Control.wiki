@@ -62,6 +62,8 @@ Given the objectives of the simulation, we detail how we calculate our objective
 
 As mentioned earlier, cycles start the moment all elevators initially become idle at their designated idle floor.
 
+For example, if the elevators 1 and 2 are idle, the moment elevator 3 becomes idle, a new cycle will start.
+
 ## Average Wait Time per Passenger
 Following the regenerative method for analysing output, the average wait time per passenger is calculated as follows
 
