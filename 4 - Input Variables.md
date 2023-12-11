@@ -9,6 +9,8 @@ While there are many types of arrival patterns, our project will focus on two as
 1. Uniform Arrival Pattern
 2. Ground Floor Heavy Arrival Pattern
 
+For the simulation, we can also define a overall `total_arrival_rate` that determines the total amount of passengers that arrive into the system. The probabilities then split the people up equally over the required movements in the building.
+
 ### Uniform Arrival Pattern
 - Assumes that an equal amount of people arrive at every floor
 - Equal proportion of people want to go from one floor to every other floor

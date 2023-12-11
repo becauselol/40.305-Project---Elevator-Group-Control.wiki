@@ -23,3 +23,68 @@ python main.py
 
 from the main project folder
 
+## Modifying the Simulation
+
+In the `main.py` file, we can modify the parameters to set the various inputs and policies for the simulation
+
+This section the params sets the overall parameters of the simulation
+```python
+params = {
+        "seed": 1,
+        "num_floors": 6,
+        "num_elevators": 3,
+        "simulation_duration": 72000
+        }
+```
+
+```python
+"""
+Controller Policies can be set to
+- Random
+- Zoning
+- Nearest
+"""
+chosen_policy = "Nearest"
+
+"""
+Arrival Pattern can be set to
+- Uniform
+- Ground Heavy
+"""
+chosen_arrival_pattern = "Ground Heavy"
+
+"""
+For Idle Floor configurations
+Make sure the length of the array is equal to the number of elevators
+And check that each value is between the floors 1 to the number of floors
+"""
+idle_floor_configuration = [3, 3, 3]
+```
+
+Further fine tuned configurations are as below for Zoning
+```python
+zoning_params = {
+        "zones": {
+                1: [1, 2],
+                2: [3, 4],
+                3: [5, 6]
+            }
+        }
+```
+
+and for arrival patterns
+```python
+uniform_arrival_args = {
+        "num_floors": params["num_floors"],
+        "total_arrival_rate": 0.6
+        }
+
+ground_heavy_args = {
+        "num_floors": params["num_floors"],
+        "total_arrival_rate": 0.6,
+        "ground_percentage": 0.35
+        }
+```
+
+
+
