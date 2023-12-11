@@ -41,6 +41,12 @@ The Event Graph is as shown below:
 
 [[/images/elevator_event_graph.png|event graph]]
 
+### Passenger Arrivals
+The main event driving the whole simulation is the passenger arrivals. Only when passengers arrive, then we trigger elevators to move.
+
+We do so by finding out which elevator is assigned to respond to the new passenger arrival and we trigger the elevator movement respectively.
+
+### Elevator movements
 
 ## Elevator Movement Logic
 Each elevator is programmed to follow the same operation logic.

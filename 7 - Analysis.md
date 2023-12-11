@@ -82,7 +82,77 @@ Ground Floor Heavy Arrival Pattern:
 [[/images/elevator_comparison_graph_groundheavy.png|wait time groundheavy comparing controllers]]
 
 
+For the Uniform Arrival pattern, it is interesting to observe that elevator 2 for the zoning policy has significantly more idle time, than the other two elevators. This could be due to how it has to move a lot less distance. However, for the Random and Nearest Elevator policies, the idle time of the elevators are about the same across the board. But the Nearest Elevator policy is still the best at maximizing utility.
+
 We see that for the Ground Floor Heavy Arrival pattern, the idle time for elevator 1 is significantly lower than the rest for the Zoning policy, this makes sense since its the only one that can service the first floor. The disparity between the elevator usage under the Zoning policy is very drastic compared to the distribution of usage in the case of the Random and Nearest Elevator policies.
 
 Overall, we still see that the Nearest Elevator policy is the best at minimizing the idle time of the elevators.
 
+## Data for above Analysis
+## Table: Average Wait Times for Passengers (Uniform Arrival Pattern, idle floors `(3,3,4)`)
+|    | controller | steady state average | floor | lower interval | upper interval |
+|---:|-----------:|---------------------:|------:|---------------:|---------------:|
+|  0 |     Random |             4.514733 |     1 |       4.436524 |       4.592942 |
+|  1 |     Random |             4.328387 |     2 |       4.246462 |       4.410311 |
+|  2 |     Random |             4.017742 |     3 |       3.925416 |       4.110068 |
+|  3 |     Random |             4.097837 |     4 |       4.017382 |       4.178292 |
+|  4 |     Random |             4.342061 |     5 |       4.268983 |       4.415139 |
+|  5 |     Random |             4.504800 |     6 |       4.422835 |       4.586765 |
+|  6 |     Zoning |             4.299805 |     1 |       4.204307 |       4.395303 |
+|  7 |     Zoning |             4.319049 |     2 |       4.230318 |       4.407779 |
+|  8 |     Zoning |             3.530067 |     3 |       3.436947 |       3.623187 |
+|  9 |     Zoning |             3.744073 |     4 |       3.665780 |       3.822365 |
+| 10 |     Zoning |             4.304167 |     5 |       4.217810 |       4.390525 |
+| 11 |     Zoning |             4.295804 |     6 |       4.210875 |       4.380732 |
+| 12 |    Nearest |             3.297615 |     1 |       3.247971 |       3.347260 |
+| 13 |    Nearest |             2.971286 |     2 |       2.915278 |       3.027295 |
+| 14 |    Nearest |             2.439912 |     3 |       2.376684 |       2.503140 |
+| 15 |    Nearest |             2.588583 |     4 |       2.535020 |       2.642147 |
+| 16 |    Nearest |             3.494518 |     5 |       3.420404 |       3.568632 |
+| 17 |    Nearest |             4.448232 |     6 |       4.367788 |       4.528677 |
+
+## Table: Average Wait Times for Passengers (Ground Floor Heavy Arrival Pattern, idle floors `(3,3,3)`)
+|    | controller | steady state average | floor | lower interval | upper interval |
+|---:|-----------:|---------------------:|------:|---------------:|---------------:|
+|  0 |     Random |             3.923278 |     1 |       3.855924 |       3.990633 |
+|  1 |     Random |             4.108038 |     2 |       4.002431 |       4.213645 |
+|  2 |     Random |             4.006417 |     3 |       3.902961 |       4.109872 |
+|  3 |     Random |             4.443174 |     4 |       4.348035 |       4.538312 |
+|  4 |     Random |             4.688774 |     5 |       4.588069 |       4.789478 |
+|  5 |     Random |             4.867173 |     6 |       4.772555 |       4.961792 |
+|  6 |     Zoning |             4.170334 |     1 |       4.112916 |       4.227752 |
+|  7 |     Zoning |             4.783515 |     2 |       4.670011 |       4.897019 |
+|  8 |     Zoning |             3.144472 |     3 |       3.041916 |       3.247028 |
+|  9 |     Zoning |             3.753227 |     4 |       3.674988 |       3.831467 |
+| 10 |     Zoning |             4.800358 |     5 |       4.706400 |       4.894316 |
+| 11 |     Zoning |             4.846862 |     6 |       4.747227 |       4.946497 |
+| 12 |    Nearest |             2.763881 |     1 |       2.723896 |       2.803867 |
+| 13 |    Nearest |             2.758057 |     2 |       2.689239 |       2.826874 |
+| 14 |    Nearest |             2.322586 |     3 |       2.253161 |       2.392011 |
+| 15 |    Nearest |             3.085365 |     4 |       3.014425 |       3.156305 |
+
+## Table: Proportion of Idle Time per elevator (Uniform Arrival Pattern, idle floors `(3,3,4)`)
+|   | controller | steady state average | elevator | lower interval | upper interval |
+|--:|-----------:|---------------------:|---------:|---------------:|---------------:|
+| 0 |     Random |             0.206831 |        1 |       0.197204 |       0.216459 |
+| 1 |     Random |             0.203371 |        2 |       0.194265 |       0.212477 |
+| 2 |     Random |             0.205077 |        3 |       0.195406 |       0.214748 |
+| 3 |     Zoning |             0.140108 |        1 |       0.133369 |       0.146847 |
+| 4 |     Zoning |             0.205334 |        2 |       0.197046 |       0.213621 |
+| 5 |     Zoning |             0.134887 |        3 |       0.127606 |       0.142167 |
+| 6 |    Nearest |             0.116262 |        1 |       0.111128 |       0.121396 |
+| 7 |    Nearest |             0.116788 |        2 |       0.111514 |       0.122062 |
+| 8 |    Nearest |             0.119295 |        3 |       0.113849 |       0.124740 |
+
+## Table: Proportion of Idle Time per elevator (Ground Floor Heavy Arrival Pattern, idle floors `(3,3,3)`)
+|   | controller | steady state average | elevator | lower interval | upper interval |
+|--:|-----------:|---------------------:|---------:|---------------:|---------------:|
+| 0 |     Random |             0.228695 |        1 |       0.219485 |       0.237905 |
+| 1 |     Random |             0.236762 |        2 |       0.226188 |       0.247335 |
+| 2 |     Random |             0.237784 |        3 |       0.227073 |       0.248494 |
+| 3 |     Zoning |             0.071350 |        1 |       0.066629 |       0.076071 |
+| 4 |     Zoning |             0.298642 |        2 |       0.289694 |       0.307589 |
+| 5 |     Zoning |             0.202257 |        3 |       0.192961 |       0.211553 |
+| 6 |    Nearest |             0.123840 |        1 |       0.118438 |       0.129241 |
+| 7 |    Nearest |             0.124041 |        2 |       0.118681 |       0.129402 |
+| 8 |    Nearest |             0.123259 |        3 |       0.117790 |       0.128728 |
