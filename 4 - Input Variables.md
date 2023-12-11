@@ -13,7 +13,16 @@ While there are many types of arrival patterns, our project will focus on two as
 - Assumes that an equal amount of people arrive at every floor
 - Equal proportion of people want to go from one floor to every other floor
 
-SAMPLE INCLUDED HERE
+An example of arrival probabilities from each floor to every other floor is as shown below:
+
+|   | 1              | 2              | 3              | 4              | 5              | 6              |
+|---|----------------|----------------|----------------|----------------|----------------|----------------|
+| 1 | 0              | $\frac{1}{30}$ | $\frac{1}{30}$ | $\frac{1}{30}$ | $\frac{1}{30}$ | $\frac{1}{30}$ |
+| 2 | $\frac{1}{30}$ | 0              | $\frac{1}{30}$ | $\frac{1}{30}$ | $\frac{1}{30}$ | $\frac{1}{30}$ |
+| 3 | $\frac{1}{30}$ | $\frac{1}{30}$ | 0              | $\frac{1}{30}$ | $\frac{1}{30}$ | $\frac{1}{30}$ |
+| 4 | $\frac{1}{30}$ | $\frac{1}{30}$ | $\frac{1}{30}$ | 0              | $\frac{1}{30}$ | $\frac{1}{30}$ |
+| 5 | $\frac{1}{30}$ | $\frac{1}{30}$ | $\frac{1}{30}$ | $\frac{1}{30}$ | 0              | $\frac{1}{30}$ |
+| 6 | $\frac{1}{30}$ | $\frac{1}{30}$ | $\frac{1}{30}$ | $\frac{1}{30}$ | $\frac{1}{30}$ | 0              |
 
 ### Ground Floor Heavy Pattern
 - A fixed proportion of people arriving and leaving every floor
