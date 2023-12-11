@@ -15,11 +15,12 @@ The Wiki is organized as follows
     - Explains the Input variables
     - Mentions the assumptions of the simulation
 5. Outputs
+    - List the output variables that the simulation yields
     - Explain how calculations for each statistic was done
 6. Experiments
     - Mention the various settings for the experiments
-6. Analysis
+7. Analysis
     - Discuss and show graphical and numerical output from running experiments
-7. Conclusion
+8. Conclusion
 
 
