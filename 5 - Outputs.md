@@ -61,18 +61,26 @@ There are a few states the elevator can be in
 Given the objectives of the simulation, we detail how we calculate our objective statistics as follows.
 
 ## Average Wait Time per Passenger
-The average wait time per passenger is calculated as follows
+Following the regenerative method for analysing output, the average wait time per passenger is calculated as follows
 
 $$
-\frac{\mathbb{E}[W]}{\mathbb{E}[P]}
+\text{Steady State Average} = \frac{\mathbb{E}[W]}{\mathbb{E}[P]}
 $$
 
 Where 
 - $W$ is the random variable of the total wait time in a cycle
 - $P$ is the random variable of the total number of passengers in a cycle
 
-## Percentage of Idle Time of Elevators
+## Percentage of Idle Time per Elevators
+Following the regenerative method for analysing output, the percentage of idle time per elevator is calculated as follows
 
+$$
+\text{Steady State Average} = \frac{\mathbb{E}[T]}{\mathbb{E}[C]}
+$$
+
+Where 
+- $T$ is the random variable of the total amount of time spent in `Move.IDLE` by all the elevators in a cycle.
+- $C$ is the random variable of the cycle duration
 
 
 
