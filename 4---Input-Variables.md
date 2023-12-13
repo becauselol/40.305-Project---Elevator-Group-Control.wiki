@@ -1,5 +1,10 @@
 Within the simulation, we are able to then modify various inputs to experiment with and find out how we can minimize our objectives with respect to various conditions
 
+# Passenger Arrivals
+All passenger arrivals are modelled as a Poisson process and the overall arrival rate of passengers can be set in the simulation.
+
+The probabilities of spawning the different profiles of passengers (source and destination of each passenger) is defined as in the below section.
+
 # Arrival Patterns
 Elevator Control Systems need to be able to handle different kinds of arrival patterns.
 
